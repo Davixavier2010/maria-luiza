@@ -1,3 +1,4 @@
+@import url("https://fonts.cdnfonts.com/css/playlist");
 @import "tailwindcss";
 
 @theme inline {
@@ -9,7 +10,7 @@
   --font-serif: var(--font-playfair), Georgia, serif;
   --font-sans: var(--font-montserrat), system-ui, sans-serif;
   --font-geometric: var(--font-poiret), sans-serif;
-  --font-script: var(--font-caveat), cursive;
+  --font-script: "Playlist", var(--font-satisfy), cursive;
 }
 
 body {

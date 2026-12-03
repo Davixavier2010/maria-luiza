@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Playfair_Display, Montserrat, Poiret_One, Caveat } from "next/font/google";
+import { Playfair_Display, Montserrat, Poiret_One, Satisfy } from "next/font/google";
 import "./globals.css";
 
 const playfair = Playfair_Display({
@@ -21,9 +21,10 @@ const poiret = Poiret_One({
   display: "swap",
 });
 
-const caveat = Caveat({
+const satisfy = Satisfy({
+  weight: "400",
   subsets: ["latin"],
-  variable: "--font-caveat",
+  variable: "--font-satisfy",
   display: "swap",
 });
 
@@ -46,7 +47,7 @@ export default function RootLayout({
   return (
     <html
       lang="pt-BR"
-      className={`${playfair.variable} ${montserrat.variable} ${poiret.variable} ${caveat.variable} scroll-smooth`}
+      className={`${playfair.variable} ${montserrat.variable} ${poiret.variable} ${satisfy.variable} scroll-smooth`}
     >
       <body className="bg-[#F7F6F2] text-[#222222] font-sans antialiased selection:bg-[#E8E6E1] selection:text-[#222222]">
         {children}
