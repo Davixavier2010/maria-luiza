@@ -185,8 +185,8 @@ export default function HomePage() {
           </div>
 
           <div className="max-w-6xl mx-auto px-6 sm:px-10 mt-14 relative">
-            <div className="hidden sm:block absolute -top-9 left-10 pointer-events-none">
-              <PaperBoatMotif className="w-36 h-auto" />
+            <div className="block absolute -top-7 left-6 sm:-top-9 sm:left-10 pointer-events-none">
+              <PaperBoatMotif className="w-24 sm:w-36 h-auto" />
             </div>
             <FlowingPathMotif className="w-full h-12 sm:h-16" />
           </div>
