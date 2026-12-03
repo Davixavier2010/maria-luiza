@@ -177,6 +177,34 @@ export function IntroSplash() {
               />
             </motion.svg>
           </div>
+
+          {/* Maria Luiza + signature wave appearing as the bulb lights up */}
+          <motion.div
+            initial={{ opacity: 0, y: 10 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.55, ease: [0.22, 1, 0.36, 1] }}
+            className="mt-4 flex flex-col items-center"
+          >
+            <span className="font-serif text-2xl sm:text-3xl tracking-[0.12em] text-[#222222]">
+              Maria Luiza
+            </span>
+            <svg
+              viewBox="0 0 240 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              className="w-44 sm:w-52 h-5 mt-1.5"
+            >
+              <motion.path
+                d="M4 14C42 4 82 22 122 12C162 2 200 18 236 10"
+                stroke="#8B8B85"
+                strokeWidth="1.2"
+                strokeLinecap="round"
+                initial={{ pathLength: 0, opacity: 0.3 }}
+                animate={{ pathLength: 1, opacity: 0.9 }}
+                transition={{ duration: 0.85, delay: 0.65, ease: "easeInOut" }}
+              />
+            </svg>
+          </motion.div>
         </motion.div>
       )}
     </AnimatePresence>
