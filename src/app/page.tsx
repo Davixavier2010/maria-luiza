@@ -13,7 +13,7 @@ import {
   FlowingPathMotif,
   RaindropMotif,
   InstagramIcon,
-  AcolhimentoLetteringSVG,
+  GraySweepCurve,
 } from "@/components/BrandMotifs";
 
 interface ReflectionItem {
@@ -196,8 +196,12 @@ export default function HomePage() {
         </section>
 
         {/* ÁREAS DE ATUAÇÃO SECTION */}
-        <section id="atuacao" className="py-16 sm:py-24 bg-[#FFFFFF] border-y border-[#E8E6E1]">
-          <div className="max-w-6xl mx-auto px-6 sm:px-10">
+        <section
+          id="atuacao"
+          className="relative py-16 sm:py-24 bg-[#FFFFFF] border-y border-[#E8E6E1] overflow-hidden"
+        >
+          <GraySweepCurve className="absolute inset-0 w-full h-full pointer-events-none select-none" />
+          <div className="max-w-6xl mx-auto px-6 sm:px-10 relative z-10">
             <motion.div
               className="max-w-2xl space-y-4 mb-12"
               initial={{ opacity: 0, y: 16 }}

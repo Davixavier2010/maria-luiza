@@ -162,3 +162,27 @@ export function AcolhimentoLetteringSVG({ className = "w-full max-w-xl h-auto" }
     </svg>
   );
 }
+
+export function GraySweepCurve({ className = "" }: { className?: string }) {
+  return (
+    <svg
+      viewBox="0 0 1200 720"
+      fill="none"
+      preserveAspectRatio="none"
+      xmlns="http://www.w3.org/2000/svg"
+      className={className}
+      aria-hidden="true"
+    >
+      <motion.path
+        d="M1040 -20 C840 95, 600 135, 745 235 C890 335, 1220 325, 1190 395 C1140 475, 580 515, 310 740"
+        stroke="#8B8B85"
+        strokeWidth="16"
+        strokeLinecap="round"
+        initial={{ pathLength: 0, opacity: 0.15 }}
+        whileInView={{ pathLength: 1, opacity: 0.35 }}
+        viewport={{ once: true, amount: 0.1 }}
+        transition={{ duration: 1.5, ease: "easeInOut" }}
+      />
+    </svg>
+  );
+}
