@@ -120,7 +120,10 @@ export default function HomePage() {
 
               <h1 className="text-[#222222] leading-[1.12]">
                 <span className="block font-sans text-2xl sm:text-3xl lg:text-4xl font-medium tracking-[0.22em] uppercase">
-                  um lugar de
+                  um lugar{" "}
+                  <span className="font-[family-name:var(--font-script)] lowercase tracking-normal text-4xl sm:text-5xl font-normal">
+                    de
+                  </span>
                 </span>
                 <motion.span
                   initial={{ opacity: 0, letterSpacing: "0.22em" }}
