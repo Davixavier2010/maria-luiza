@@ -6,6 +6,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { ArrowRight, BookOpen, HeartHandshake, Sparkles, GraduationCap, X } from "lucide-react";
 import { Navbar, INSTAGRAM_URL } from "@/components/Navbar";
 import { ContactForm } from "@/components/ContactForm";
+import { IntroSplash } from "@/components/IntroSplash";
 import {
   MonogramML,
   PaperBoatMotif,
@@ -100,6 +101,7 @@ export default function HomePage() {
 
   return (
     <div className="min-h-screen flex flex-col bg-[#F7F6F2] text-[#222222]">
+      <IntroSplash />
       <Navbar />
 
       <main className="flex-1">
