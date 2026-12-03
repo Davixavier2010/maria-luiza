@@ -30,25 +30,25 @@ const AREAS = [
     icon: HeartHandshake,
     title: "Psicologia Clínica",
     description:
-      "Escuta sensível, ética profissional e vivência prática nos estágios básicos e clínicos (I a VI), compreendendo os limites e a responsabilidade do cuidado.",
+      "Escuta sensível, ética profissional e vivência prática nos estágios I a VI.",
   },
   {
     icon: Sparkles,
     title: "Psicanálise",
     description:
-      "Atenção à subjetividade, ao desejo e ao inconsciente — olhando para o que se sente e para a liberdade de ser quem se é diante da complexidade humana.",
+      "Atenção à subjetividade, ao desejo e ao que se sente além do que se diz.",
   },
   {
     icon: GraduationCap,
     title: "Psicologia Infantil & Educação",
     description:
-      "Criação de projeto de jogo terapêutico e educativo nascido de uma necessidade real, unindo teoria e prática para transformar cenários.",
+      "Projeto de jogo terapêutico e educativo unindo teoria e prática.",
   },
   {
     icon: BookOpen,
     title: "Psicologia & Oncologia",
     description:
-      "Estudos e dedicação ao acolhimento humano em contextos de saúde e oncologia, unindo presença, empatia e rigor acadêmico.",
+      "Estudos voltados ao acolhimento humano em contextos de saúde.",
   },
 ];
 
@@ -58,7 +58,7 @@ const REFLECTIONS: ReflectionItem[] = [
     tag: "Existencialismo",
     title: "Sobre liberdade e escolhas",
     excerpt:
-      "Como Sartre um dia disse, somos condenados a ser livres. Toda escolha tem um custo. Toda não-escolha também.",
+      "Toda escolha tem um custo. Toda não-escolha também.",
     fullText:
       "Como Sartre um dia disse, somos condenados a ser livres. Mesmo quando você tenta não decidir, já decidiu. Toda escolha tem um custo. Toda não-escolha também. Escolha o seu difícil.",
     date: "Janeiro de 2026",
@@ -68,7 +68,7 @@ const REFLECTIONS: ReflectionItem[] = [
     tag: "Leitura & Formação",
     title: "Cartas a um Jovem Terapeuta",
     excerpt:
-      "Entre trechos que confortam e trechos que confrontam, uma materialização da vida, do tempo e do querer ser.",
+      "Trechos que confortam e confrontam sobre vida, tempo e existir.",
     fullText:
       "Entre trechos que confortam e trechos que confrontam separei esse compilado enquanto lia “Cartas a um Jovem Terapeuta”. Uma materialização da vida, do tempo, da existência, do passado e do presente coexistindo. E por fim uma clareza confortante da hipocrisia (tão humana) de querer ser.",
     date: "Janeiro de 2026",
@@ -88,7 +88,7 @@ const REFLECTIONS: ReflectionItem[] = [
     tag: "Projeto Acadêmico",
     title: "Da teoria à prática: jogo terapêutico",
     excerpt:
-      "Um trabalho de semestre que se tornou um projeto. Nada é mais valioso do que enxergar a teoria acontecer diante dos olhos.",
+      "Ver a teoria acontecer e modificar diante dos nossos olhos.",
     fullText:
       "Um trabalho de semestre que se tornou um projeto nascido de uma necessidade real e do desejo de mudar um cenário. Nada é mais valioso do que enxergar a teoria acontecer e modificar diante dos nossos olhos. “Faz o que deves, e está no que fazes.”",
     date: "Junho de 2026",
@@ -133,10 +133,8 @@ export default function HomePage() {
               </h1>
 
               <p className="text-base sm:text-lg text-[#222222]/80 max-w-xl leading-relaxed">
-                <strong>A Teoria &amp; A minha prática.</strong> Sou Maria Luiza
-                Faio, graduanda em Psicologia na Universidade Anhembi Morumbi. Um
-                espaço sensível para compartilhar estudos, estágios e reflexões
-                sobre o humano.
+                <strong>A Teoria &amp; A minha prática.</strong> Maria Luiza
+                Faio — graduanda em Psicologia na Universidade Anhembi Morumbi.
               </p>
 
               <div className="flex flex-wrap items-center gap-4 pt-2">
@@ -210,10 +208,6 @@ export default function HomePage() {
               <h2 className="font-serif text-3xl sm:text-4xl text-[#222222]">
                 Onde a teoria encontra a prática
               </h2>
-              <p className="text-base text-[#222222]/75 leading-relaxed">
-                Os campos da Psicologia que guiam minha formação acadêmica,
-                projetos e vivências em estágio.
-              </p>
             </motion.div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -245,8 +239,69 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* SOBRE SECTION */}
-        <section id="sobre" className="py-16 sm:py-24">
+        {/* REFLEXÕES SECTION */}
+        <section id="reflexoes" className="py-16 sm:py-24">
+          <div className="max-w-6xl mx-auto px-6 sm:px-10">
+            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-12">
+              <div className="space-y-3 max-w-xl">
+                <span className="text-xs tracking-[0.2em] uppercase text-[#8B8B85]">
+                  Caderno de reflexões
+                </span>
+                <h2 className="font-serif text-3xl sm:text-4xl text-[#222222]">
+                  Escritos do Instagram
+                </h2>
+              </div>
+
+              <a
+                href={INSTAGRAM_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 text-sm font-medium text-[#222222] hover:text-[#8B8B85] transition-colors"
+              >
+                <InstagramIcon className="w-4 h-4" />
+                <span>@psicomarialuizafaio</span>
+                <ArrowRight className="w-4 h-4" strokeWidth={1.6} />
+              </a>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              {REFLECTIONS.map((item, idx) => (
+                <motion.button
+                  key={item.id}
+                  type="button"
+                  onClick={() => setSelectedReflection(item)}
+                  initial={{ opacity: 0, y: 16 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, amount: 0.2 }}
+                  transition={{ duration: 0.5, delay: idx * 0.07 }}
+                  whileHover={{ y: -2 }}
+                  className="text-left p-7 rounded-2xl bg-[#FFFFFF] border border-[#E8E6E1] hover:border-[#222222]/35 transition-all cursor-pointer flex flex-col justify-between"
+                >
+                  <div>
+                    <div className="flex items-center justify-between gap-4 mb-4">
+                      <span className="text-xs tracking-wider uppercase text-[#8B8B85]">
+                        {item.tag}
+                      </span>
+                      <span className="text-xs text-[#8B8B85]">{item.date}</span>
+                    </div>
+                    <h3 className="font-serif text-xl sm:text-2xl text-[#222222] mb-2">
+                      {item.title}
+                    </h3>
+                    <p className="text-sm text-[#222222]/75 leading-relaxed">
+                      {item.excerpt}
+                    </p>
+                  </div>
+                  <span className="mt-5 inline-flex items-center gap-1.5 text-xs font-medium text-[#222222]">
+                    Ler reflexão <ArrowRight className="w-3.5 h-3.5" />
+                  </span>
+                </motion.button>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* SOBRE SECTION (antes do contato) */}
+        <section id="sobre" className="py-16 sm:py-24 bg-[#FFFFFF] border-y border-[#E8E6E1]">
           <div className="max-w-6xl mx-auto px-6 sm:px-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <motion.div
               className="lg:col-span-5 order-2 lg:order-1"
@@ -255,7 +310,7 @@ export default function HomePage() {
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.7 }}
             >
-              <div className="relative aspect-[4/5] w-full max-w-md mx-auto rounded-2xl overflow-hidden border border-[#E8E6E1] bg-[#FFFFFF]">
+              <div className="relative aspect-[4/5] w-full max-w-md mx-auto rounded-2xl overflow-hidden border border-[#E8E6E1] bg-[#F7F6F2]">
                 <Image
                   src="/images/about-maria.jpg"
                   alt="Maria Luiza Faio — escolha o seu difícil"
@@ -280,18 +335,13 @@ export default function HomePage() {
                 Escuta, cuidado e presença.
               </h2>
               <p className="text-base text-[#222222]/80 leading-relaxed">
-                Sou estudante de Psicologia na{" "}
-                <strong>Universidade Anhembi Morumbi</strong>, em São José dos
-                Campos. Ao longo dos meus estágios básicos e clínicos (I a VI),
-                descobri que nada substitui o encontro genuíno com a
-                complexidade de cada sujeito.
+                Estudante de Psicologia na{" "}
+                <strong>Universidade Anhembi Morumbi</strong> (São José dos
+                Campos), com vivência nos estágios básicos e clínicos I a VI.
               </p>
               <p className="text-base text-[#222222]/80 leading-relaxed">
-                Carrego comigo o lema{" "}
-                <em>“Faz o que deves, e está no que fazes”</em> — vivendo
-                diariamente a graça do encontro entre o desejo e o propósito,
-                com rigor teórico, sensibilidade e respeito aos limites éticos da
-                profissão.
+                <em>“Faz o que deves, e está no que fazes”</em> — unindo desejo,
+                propósito e ética profissional.
               </p>
 
               <div className="pt-2 flex flex-wrap gap-3">
@@ -299,7 +349,7 @@ export default function HomePage() {
                   (badge) => (
                     <span
                       key={badge}
-                      className="px-4 py-1.5 rounded-full bg-[#FFFFFF] border border-[#E8E6E1] text-xs text-[#222222]"
+                      className="px-4 py-1.5 rounded-full bg-[#F7F6F2] border border-[#E8E6E1] text-xs text-[#222222]"
                     >
                       {badge}
                     </span>
@@ -307,67 +357,6 @@ export default function HomePage() {
                 )}
               </div>
             </motion.div>
-          </div>
-        </section>
-
-        {/* REFLEXÕES SECTION */}
-        <section id="reflexoes" className="py-16 sm:py-24 bg-[#FFFFFF] border-y border-[#E8E6E1]">
-          <div className="max-w-6xl mx-auto px-6 sm:px-10">
-            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-12">
-              <div className="space-y-3 max-w-xl">
-                <span className="text-xs tracking-[0.2em] uppercase text-[#8B8B85]">
-                  Caderno de reflexões
-                </span>
-                <h2 className="font-serif text-3xl sm:text-4xl text-[#222222]">
-                  Escritos e vivências do Instagram
-                </h2>
-              </div>
-
-              <a
-                href={INSTAGRAM_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 text-sm font-medium text-[#222222] hover:text-[#8B8B85] transition-colors"
-              >
-                <InstagramIcon className="w-4 h-4" />
-                <span>Ver todos no @psicomarialuizafaio</span>
-                <ArrowRight className="w-4 h-4" strokeWidth={1.6} />
-              </a>
-            </div>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              {REFLECTIONS.map((item, idx) => (
-                <motion.button
-                  key={item.id}
-                  type="button"
-                  onClick={() => setSelectedReflection(item)}
-                  initial={{ opacity: 0, y: 16 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true, amount: 0.2 }}
-                  transition={{ duration: 0.5, delay: idx * 0.07 }}
-                  whileHover={{ y: -2 }}
-                  className="text-left p-7 rounded-2xl bg-[#F7F6F2] border border-[#E8E6E1] hover:border-[#222222]/35 transition-all cursor-pointer flex flex-col justify-between"
-                >
-                  <div>
-                    <div className="flex items-center justify-between gap-4 mb-4">
-                      <span className="text-xs tracking-wider uppercase text-[#8B8B85]">
-                        {item.tag}
-                      </span>
-                      <span className="text-xs text-[#8B8B85]">{item.date}</span>
-                    </div>
-                    <h3 className="font-serif text-xl sm:text-2xl text-[#222222] mb-2">
-                      {item.title}
-                    </h3>
-                    <p className="text-sm text-[#222222]/75 leading-relaxed">
-                      {item.excerpt}
-                    </p>
-                  </div>
-                  <span className="mt-5 inline-flex items-center gap-1.5 text-xs font-medium text-[#222222]">
-                    Ler reflexão completa <ArrowRight className="w-3.5 h-3.5" />
-                  </span>
-                </motion.button>
-              ))}
-            </div>
           </div>
         </section>
 
@@ -387,9 +376,8 @@ export default function HomePage() {
               <h2 className="font-serif text-3xl sm:text-4xl text-[#222222]">
                 Vamos conversar?
               </h2>
-              <p className="text-base text-[#222222]/75 max-w-lg mx-auto">
-                Envie uma mensagem sobre projetos acadêmicos, trocas sobre
-                Psicologia ou acompanhe meu trabalho diretamente pelo Instagram.
+              <p className="text-base text-[#222222]/75 max-w-md mx-auto">
+                Envie uma mensagem ou acompanhe pelo Instagram.
               </p>
             </motion.div>
 
