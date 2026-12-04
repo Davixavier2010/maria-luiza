@@ -34,8 +34,22 @@ export const metadata: Metadata = {
     "Portfólio de Maria Luiza Faio, estudante de Psicologia na Universidade Anhembi Morumbi (São José dos Campos). Psicologia Clínica, Psicanálise, Psicologia Infantil e Escuta.",
   openGraph: {
     title: "Maria Luiza Faio | Psicologia",
-    description: "A Teoria & A (minha) prática. Escuta, cuidado e presença.",
+    description: "A Teoria & A minha prática. Escuta, cuidado e presença.",
     type: "website",
+    images: [
+      {
+        url: "/images/og-boat.png",
+        width: 1200,
+        height: 630,
+        alt: "Maria Luiza Faio | Psicologia",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Maria Luiza Faio | Psicologia",
+    description: "A Teoria & A minha prática. Escuta, cuidado e presença.",
+    images: ["/images/og-boat.png"],
   },
 };
 
