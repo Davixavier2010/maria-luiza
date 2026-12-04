@@ -175,7 +175,7 @@ export default function HomePage() {
             >
               <div className="relative aspect-[4/5] w-full max-w-md mx-auto rounded-2xl overflow-hidden border border-[#E8E6E1] bg-[#E8E6E1]/40">
                 <Image
-                  src="/images/hero-maria.jpg"
+                  src="/images/hero-maria-v2.jpg"
                   alt="Maria Luiza Faio — Estudante de Psicologia"
                   fill
                   priority
