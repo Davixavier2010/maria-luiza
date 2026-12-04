@@ -173,13 +173,13 @@ export default function HomePage() {
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.85, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
             >
-              <div className="relative aspect-[4/5] w-full max-w-md mx-auto rounded-2xl overflow-hidden border border-[#E8E6E1] bg-[#E8E6E1]/40">
+              <div className="relative aspect-[3/4] w-full max-w-sm mx-auto">
                 <Image
-                  src="/images/hero-maria-v2.jpg"
+                  src="/images/hero-maria-cutout.png"
                   alt="Maria Luiza Faio — Estudante de Psicologia"
                   fill
                   priority
-                  className="object-cover"
+                  className="object-contain drop-shadow-[0_18px_28px_rgba(34,34,34,0.12)]"
                   sizes="(max-width: 1024px) 100vw, 40vw"
                 />
               </div>
